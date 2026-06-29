@@ -1,16 +1,34 @@
-# skills.md
-# INSTRUCTIONS: Generate a draft by prompting AI, then manually refine this file.
-# Delete these comments before committing.
-
 skills:
-  - name: [skill_name]
-    description: [One sentence — what does this skill do?]
-    input: [What does it receive? Type and format.]
-    output: [What does it return? Type and format.]
-    error_handling: [What does it do when input is invalid or ambiguous?]
 
-  - name: [second_skill_name]
-    description: [One sentence]
-    input: [Type and format]
-    output: [Type and format]
-    error_handling: [What does it do when input is invalid or ambiguous?]
+* name: load_dataset
+  description: >
+  Reads the budget CSV file, validates required columns,
+  identifies null rows, and reports data quality issues.
+
+  input: >
+  CSV file containing ward budget information.
+
+  output: >
+  Validated dataset along with null count and details of rows
+  containing missing actual_spend values.
+
+  error_handling: >
+  If required columns are missing or the file cannot be read,
+  stop processing and return an error message.
+
+* name: compute_growth
+  description: >
+  Computes period-over-period growth for a specific ward and
+  category using the requested growth type.
+
+  input: >
+  Dataset, ward name, category name, and growth type.
+
+  output: >
+  Per-period growth table including actual spend, growth value,
+  growth formula, and null flags.
+
+  error_handling: >
+  If ward, category, or growth type is missing, refuse computation.
+  If actual_spend is null or previous value is null/zero,
+  flag the row and do not compute growth.

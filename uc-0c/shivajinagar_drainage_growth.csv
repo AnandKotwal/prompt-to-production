@@ -1,0 +1,13 @@
+period,ward,category,budgeted_amount,actual_spend,previous_actual_spend,growth_value,growth_formula,null_flag,null_reason,notes
+2024-01,Ward 2 – Shivajinagar,Drainage & Flooding,10.0,10.9,,,N/A (no previous period),False,,
+2024-02,Ward 2 – Shivajinagar,Drainage & Flooding,10.0,10.4,10.9,-4.6,(($10.4L - $10.9L) / $10.9L) * 100,False,,
+2024-03,Ward 2 – Shivajinagar,Drainage & Flooding,10.0,,,,N/A (null actual_spend),True,Data not submitted by ward office,Data not submitted by ward office
+2024-04,Ward 2 – Shivajinagar,Drainage & Flooding,10.0,10.0,,,N/A (previous period null or zero),False,,
+2024-05,Ward 2 – Shivajinagar,Drainage & Flooding,10.0,10.2,10.0,2.0,(($10.2L - $10.0L) / $10.0L) * 100,False,,
+2024-06,Ward 2 – Shivajinagar,Drainage & Flooding,10.0,12.3,10.2,20.6,(($12.3L - $10.2L) / $10.2L) * 100,False,,
+2024-07,Ward 2 – Shivajinagar,Drainage & Flooding,10.0,12.6,12.3,2.4,(($12.6L - $12.3L) / $12.3L) * 100,False,,
+2024-08,Ward 2 – Shivajinagar,Drainage & Flooding,10.0,12.8,12.6,1.6,(($12.8L - $12.6L) / $12.6L) * 100,False,,
+2024-09,Ward 2 – Shivajinagar,Drainage & Flooding,10.0,12.9,12.8,0.8,(($12.9L - $12.8L) / $12.8L) * 100,False,,
+2024-10,Ward 2 – Shivajinagar,Drainage & Flooding,10.0,11.5,12.9,-10.9,(($11.5L - $12.9L) / $12.9L) * 100,False,,
+2024-11,Ward 2 – Shivajinagar,Drainage & Flooding,10.0,10.4,11.5,-9.6,(($10.4L - $11.5L) / $11.5L) * 100,False,,
+2024-12,Ward 2 – Shivajinagar,Drainage & Flooding,10.0,8.4,10.4,-19.2,(($8.4L - $10.4L) / $10.4L) * 100,False,,
