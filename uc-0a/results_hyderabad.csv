@@ -1,0 +1,16 @@
+complaint_id,category,priority,reason,flag
+GH-202401,Flooding,Urgent,Complaint description mentions 'flood' which supports the category Flooding.,
+GH-202402,Other,Standard,"Complaint description mentions 'drain', 'flood' from multiple categories and is therefore ambiguous.",NEEDS_REVIEW
+GH-202406,Drain Blockage,Standard,Complaint description mentions 'drain' which supports the category Drain Blockage.,
+GH-202407,Drain Blockage,Standard,Complaint description mentions 'drain' which supports the category Drain Blockage.,
+GH-202410,Pothole,Standard,Complaint description mentions 'pothole' which supports the category Pothole.,
+GH-202411,Pothole,Urgent,Complaint description mentions 'pothole' which supports the category Pothole.,
+GH-202412,Pothole,Urgent,Complaint description mentions 'pothole' which supports the category Pothole.,
+GH-202417,Other,Standard,"Complaint description mentions 'garbage', 'heritage', 'hot' from multiple categories and is therefore ambiguous.",NEEDS_REVIEW
+GH-202420,Other,Standard,Complaint description does not contain any category keyword and is set to Other.,NEEDS_REVIEW
+GH-202422,Other,Urgent,Complaint description does not contain any category keyword and is set to Other.,NEEDS_REVIEW
+GH-202424,Flooding,Standard,Complaint description mentions 'flood' which supports the category Flooding.,
+GH-202428,Waste,Standard,Complaint description mentions 'waste' which supports the category Waste.,
+GH-202432,Other,Standard,Complaint description does not contain any category keyword and is set to Other.,NEEDS_REVIEW
+GH-202448,Other,Standard,"Complaint description mentions 'drain', 'flooding' from multiple categories and is therefore ambiguous.",NEEDS_REVIEW
+GH-202438,Other,Standard,Complaint description does not contain any category keyword and is set to Other.,NEEDS_REVIEW

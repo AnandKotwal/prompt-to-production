@@ -1,0 +1,16 @@
+complaint_id,category,priority,reason,flag
+PM-202401,Pothole,Standard,Complaint description mentions 'pothole' which supports the category Pothole.,
+PM-202402,Pothole,Urgent,Complaint description mentions 'pothole' which supports the category Pothole.,
+PM-202406,Flooding,Standard,Complaint description mentions 'flood' which supports the category Flooding.,
+PM-202408,Other,Standard,"Complaint description mentions 'drain', 'flood' from multiple categories and is therefore ambiguous.",NEEDS_REVIEW
+PM-202410,Streetlight,Standard,Complaint description mentions 'streetlight' which supports the category Streetlight.,
+PM-202411,Streetlight,Urgent,Complaint description mentions 'streetlight' which supports the category Streetlight.,
+PM-202413,Waste,Standard,Complaint description mentions 'garbage' which supports the category Waste.,
+PM-202418,Noise,Standard,Complaint description mentions 'music' which supports the category Noise.,
+PM-202419,Road Damage,Standard,Complaint description mentions 'crack' which supports the category Road Damage.,
+PM-202420,Other,Urgent,Complaint description does not contain any category keyword and is set to Other.,NEEDS_REVIEW
+PM-202427,Flooding,Standard,Complaint description mentions 'flood' which supports the category Flooding.,
+PM-202428,Other,Standard,Complaint description does not contain any category keyword and is set to Other.,NEEDS_REVIEW
+PM-202430,Heritage Damage,Standard,Complaint description mentions 'heritage' which supports the category Heritage Damage.,
+PM-202433,Waste,Standard,Complaint description mentions 'waste' which supports the category Waste.,
+PM-202446,Other,Urgent,Complaint description does not contain any category keyword and is set to Other.,NEEDS_REVIEW
